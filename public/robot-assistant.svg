@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Robot asistente">
+  <defs>
+    <linearGradient id="shell" x1="48" y1="36" x2="190" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F7F0"/>
+      <stop offset=".65" stop-color="#DDE8DE"/>
+      <stop offset="1" stop-color="#AFC4B3"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="73" y1="82" x2="166" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3328"/>
+      <stop offset="1" stop-color="#0E2118"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="211" rx="58" ry="12" fill="#183629" opacity=".16"/>
+  <path d="M120 44V25" fill="none" stroke="#263D31" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="120" cy="21" r="9" fill="#78A987" stroke="#263D31" stroke-width="5"/>
+  <rect x="44" y="48" width="152" height="132" rx="54" fill="url(#shell)" stroke="#263D31" stroke-width="8"/>
+  <rect x="63" y="73" width="114" height="82" rx="38" fill="url(#screen)" stroke="#263D31" stroke-width="7"/>
+  <circle cx="92" cy="114" r="9" fill="#A9DAB3"/>
+  <circle cx="148" cy="114" r="9" fill="#A9DAB3"/>
+  <circle cx="92" cy="114" r="3.5" fill="#173426"/>
+  <circle cx="148" cy="114" r="3.5" fill="#173426"/>
+  <path d="M103 137c9 8 25 8 34 0" fill="none" stroke="#A9DAB3" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="44" cy="114" r="13" fill="#DDE8DE" stroke="#263D31" stroke-width="7"/>
+  <circle cx="196" cy="114" r="13" fill="#DDE8DE" stroke="#263D31" stroke-width="7"/>
+  <path d="M77 180v19M163 180v19" fill="none" stroke="#263D31" stroke-width="9" stroke-linecap="round"/>
+  <rect x="64" y="196" width="30" height="14" rx="7" fill="#9EB9A6"/>
+  <rect x="146" y="196" width="30" height="14" rx="7" fill="#9EB9A6"/>
+  <path d="M106 48h28" fill="none" stroke="#263D31" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+</svg>
